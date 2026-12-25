@@ -1,0 +1,21 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+		A1 = {isa = PBXBuildFile; fileRef = A2;};
+		A2 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tests/TapTests.swift; sourceTree = "<group>";};
+		A3 = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = ReproUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR;};
+		A4 = {isa = PBXGroup; children = (A2, A5); sourceTree = "<group>";};
+		A5 = {isa = PBXGroup; children = (A3); name = Products; sourceTree = "<group>";};
+		A6 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A1); runOnlyForDeploymentPostprocessing = 0;};
+		A7 = {isa = PBXNativeTarget; buildConfigurationList = B1; buildPhases = (A6); buildRules = (); dependencies = (); name = ReproUITests; productName = ReproUITests; productReference = A3; productType = "com.apple.product-type.bundle.ui-testing";};
+		A8 = {isa = PBXProject; attributes = {LastUpgradeCheck = 2700;}; buildConfigurationList = B2; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base); mainGroup = A4; productRefGroup = A5; projectDirPath = ""; projectRoot = ""; targets = (A7);};
+		B1 = {isa = XCConfigurationList; buildConfigurations = (B3); defaultConfigurationIsVisible = 0; defaultConfigurationName = Debug;};
+		B2 = {isa = XCConfigurationList; buildConfigurations = (B4); defaultConfigurationIsVisible = 0; defaultConfigurationName = Debug;};
+		B3 = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_IDENTITY = "-"; CODE_SIGN_STYLE = Manual; GENERATE_INFOPLIST_FILE = YES; PRODUCT_BUNDLE_IDENTIFIER = com.example.repro.uitests; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2";}; name = Debug;};
+		B4 = {isa = XCBuildConfiguration; buildSettings = {IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; ONLY_ACTIVE_ARCH = YES;}; name = Debug;};
+	};
+	rootObject = A8;
+}
