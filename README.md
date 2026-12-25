@@ -1,5 +1,7 @@
 # .NET MAUI iOS: Label.Padding moves a Span's tap area away from its text
 
+Reported as [dotnet/maui#42422](https://github.com/dotnet/maui/issues/42422).
+
 On iOS, when a `Label` has `Padding`, a `TapGestureRecognizer` on a `Span` does not respond where the text is drawn. It responds where the text would be without the `Padding`.
 
 ```sh
