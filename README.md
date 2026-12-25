@@ -17,3 +17,5 @@ It builds the app, creates an iOS 27.2 simulator, taps with XCUITest, checks the
 The workflow is green only when the bug reproduces and the other two legs behave.
 
 Versions: .NET SDK 11.0.100, workload set 11.0.100.1, Microsoft.Maui.Controls 11.0.20, Xcode 27.2, iOS 27.2 simulator (iPhone 17 Pro). Needs an Apple silicon Mac.
+
+CI run: https://github.com/TheCodeTraveler/maui-ios-span-tap-label-padding-repro/actions/runs/51729170455
